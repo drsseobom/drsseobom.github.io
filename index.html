@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<script>addEventListener('DOMContentLoaded',()=>{const n=new Date(),t=String(n.getFullYear()%100).padStart(2,'0')+String(n.getMonth()+1).padStart(2,'0')+String(n.getDate()).padStart(2,'0');document.querySelectorAll('[data-date]').forEach(c=>{if(c.dataset.date>t)c.dataset.future=''})})</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>닥터써봄 | 쇼츠 속 상품 모음</title>
+<meta name="description" content="퇴근하고 아빠가 되는 닥터써봄이 쇼츠에서 소개한 상품 모음">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f7f2e8;--card:#fffdf8;--raised:#f1e9da;--line:#3d302914;--t1:#2e241e;--t2:#5e5249;--t3:#7d7066;--cp:#b4472b;--nv:#08734f;--oh:#1f7fa8;--ease:cubic-bezier(.2,.7,.3,1)}
+body{margin:0;color:var(--t1);background:radial-gradient(#e4dccb 1px,transparent 1.2px) 0 0/20px 20px,var(--bg);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+main{max-width:480px;margin:auto;padding:32px 16px 40px}h1,h2,p,figure{margin:0}
+header{display:flex;align-items:center;gap:12px;padding:0 4px 20px}header svg{flex:none}h1{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.3}header p{font-size:14px;color:var(--t2);margin-top:2px}
+.tools{position:sticky;top:0;z-index:2;margin:0 -16px;padding:8px 16px 12px;background:var(--bg)}
+input{width:100%;height:44px;font:inherit;font-size:16px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--t1);transition:border-color .15s var(--ease)}input::placeholder{color:var(--t3)}input:focus{outline:none;border-color:var(--t2)}
+nav{display:flex;gap:4px;margin-top:8px;padding:4px;background:var(--raised);border-radius:12px}
+nav button{flex:1 1 auto;white-space:nowrap;font:inherit;font-size:14px;font-weight:500;height:36px;padding:0 10px;border:0;border-radius:8px;background:none;color:var(--t2);cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease)}
+nav button[aria-pressed=true]{background:var(--card);color:var(--t1);box-shadow:0 1px 2px #3d302918,0 0 0 1px var(--line)}nav button:focus-visible{outline:2px solid var(--t1);outline-offset:1px}
+section{display:grid;gap:12px;margin-top:8px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 1px 2px #3d30290d}
+.info{display:flex;align-items:center;gap:16px}.info>div{flex:1;min-width:0}
+figure{flex:none;width:80px;height:80px;border-radius:12px;background:#fbf4e6;display:grid;place-items:center;overflow:hidden}figure img,figure svg{width:100%;height:100%;object-fit:contain;padding:4px}figure svg{padding:8px}
+figure.blank{background:var(--raised)}
+h2{font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.4}
+.desc{color:var(--t2);font-size:14px;line-height:1.5;margin-top:4px}.desc i{font-style:normal;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:500;color:var(--nv);margin:0 0 2px;width:fit-content}.desc i{display:flex}.desc i:before{content:'';width:6px;height:6px;border-radius:3px;background:currentColor}
+.note{color:var(--t3);font-size:13px;margin-top:6px;line-height:1.65}
+.btns{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+a{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:40px;padding:0 16px;white-space:nowrap;text-decoration:none;font-weight:500;font-size:15px;color:#fff;border-radius:10px;transition:background-color .15s var(--ease),transform .1s var(--ease)}
+a.cp{background:var(--cp);order:1}a.nv{background:var(--nv);order:2}a.oh{order:3}a.cp:hover{background:#9e3d24}a.nv:hover{background:#065f41}a.oh{background:var(--oh)}a.oh:hover{background:#17668a}a:active{transform:scale(.98)}a:focus-visible{outline:2px solid var(--t1);outline-offset:2px}
+a:after{content:'';width:14px;height:14px;background:currentColor;opacity:.85;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat}
+[data-future],[hidden]{display:none!important}
+.empty{text-align:center;color:var(--t3);font-size:14px;padding:32px 0}
+footer{color:var(--t3);font-size:12px;line-height:1.6;margin-top:32px;padding:16px 4px 0;border-top:1px dashed #d8c4a8}footer p+p{margin-top:4px}
+@media(max-width:360px){article{padding:12px}figure{width:68px;height:68px}.info{gap:12px}nav button{padding:0 8px}}
+@media(max-width:339px){nav .pre{display:none}}
+</style></head>
+<body><main>
+<header><svg width="52" height="52" viewBox="0 0 80 80" aria-hidden="true"><g fill="#efb678" stroke="#623f2c" stroke-width="2.5"><circle cx="17" cy="20" r="11"/><circle cx="63" cy="20" r="11"/><rect x="9" y="13" width="62" height="55" rx="26"/></g><g fill="#523223"><circle cx="28" cy="39" r="3"/><circle cx="52" cy="39" r="3"/><ellipse cx="40" cy="49" rx="11" ry="9" fill="#fff4d6"/><ellipse cx="40" cy="46" rx="4" ry="3"/></g><path d="M35 52Q40 55 45 52" fill="none" stroke="#582f20" stroke-width="2"/><path d="M39 9h19v14H39z" fill="#fffaf1" stroke="#623f2c" stroke-width="1.8"/><path d="M48 11v10m-5-5h10" stroke="#108365" stroke-width="3"/></svg><div><h1>닥터써봄</h1><p>퇴근하고 아빠가 되는 닥터써봄</p></div></header>
+<div class="tools"><input id="q" type="search" placeholder="상품명이나 연예인 이름으로 찾기" aria-label="상품 검색">
+<nav aria-label="분류"><button data-tab="all" aria-pressed="true">전체</button><button data-tab="celeb" aria-pressed="false">연예인 애장품</button><button data-tab="life" aria-pressed="false"><span class="pre">닥터써봄 </span>생활꿀템</button></nav></div>
+<section>
+<article data-date="270210" data-type="celeb" data-search="다우니 언스토퍼블 퓨전 선셋 시트러스 브라이언 ">
+<div class="info"><figure><img src="img/270210_42.webp" alt="다우니 언스토퍼블 퓨전 선셋 시트러스" loading="lazy" width="160" height="160"></figure><div><h2>다우니 언스토퍼블 퓨전 선셋 시트러스</h2><p class="desc">브라이언 씨가 소개한 향기 부스터</p><p class="note">쿠팡 600g · 네이버 598g(해외직배송), 같은 21.1oz 제품</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jC8KBJmDeK">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/Gpr59XyK">네이버에서 보기</a></div></article>
+<article data-date="270130" data-type="celeb" data-search="롬멜스바흐 ER600 6구 계란찜기 최화정 ">
+<div class="info"><figure><img src="img/270130_41.webp" alt="롬멜스바흐 ER600 6구 계란찜기" loading="lazy" width="160" height="160"></figure><div><h2>롬멜스바흐 ER600 6구 계란찜기</h2><p class="desc">최화정 씨가 소개한 계란찜기</p><p class="note">오늘의집은 해외직배송이에요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jC0xa8ysea">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/5RA1cKnh">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/AM3lFER?af">오늘의집에서 보기</a></div></article>
+<article data-date="270123" data-type="celeb" data-search="아로마티카 로즈마리 헤어 씨크닝 컨디셔너 한혜진 ">
+<div class="info"><figure><img src="img/270123_40.webp" alt="아로마티카 로즈마리 헤어 씨크닝 컨디셔너" loading="lazy" width="160" height="160"></figure><div><h2>아로마티카 로즈마리 헤어 씨크닝 컨디셔너</h2><p class="desc">한혜진 씨가 소개한 컨디셔너</p><p class="note">두 곳 모두 400mL 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jC80HGNMB2">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/GLhqBrm7">네이버에서 보기</a></div></article>
+<article data-date="270119" data-type="celeb" data-search="트라이앵글 와이어 치즈 슬라이서 김나영 ">
+<div class="info"><figure><img src="img/270119_39.webp" alt="트라이앵글 와이어 치즈 슬라이서" loading="lazy" width="160" height="160"></figure><div><h2>트라이앵글 와이어 치즈 슬라이서</h2><p class="desc">김나영 씨가 소개한 치즈 슬라이서</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCQ8H0NLNt">쿠팡에서 보기</a></div></article>
+<article data-date="270118" data-type="celeb" data-search="까띠 향기 청소티슈 브라이언 ">
+<div class="info"><figure><img src="img/270118_38.webp" alt="까띠 향기 청소티슈" loading="lazy" width="160" height="160"></figure><div><h2>까띠 향기 청소티슈</h2><p class="desc">브라이언 씨가 소개한 청소티슈</p><p class="note">30매 × 2팩(라임+우드) · 네이버는 옵션을 골라 주세요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCPUMZaKqG">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xWIyFy19">네이버에서 보기</a></div></article>
+<article data-date="270117" data-type="celeb" data-search="발본다 휴대용 미니 실링기 윤혜진 ">
+<div class="info"><figure><img src="img/270117_37.webp" alt="발본다 휴대용 미니 실링기" loading="lazy" width="160" height="160"></figure><div><h2>발본다 휴대용 미니 실링기</h2><p class="desc">윤혜진 씨가 소개한 봉지 실링기</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCPv4mXHRA">쿠팡에서 보기</a></div></article>
+<article data-date="270116" data-type="celeb" data-search="덴트릭스 뷰티풀링 오일가글 최화정 ">
+<div class="info"><figure><img src="img/270116_36.webp" alt="덴트릭스 뷰티풀링 오일가글" loading="lazy" width="160" height="160"></figure><div><h2>덴트릭스 뷰티풀링 오일가글</h2><p class="desc">최화정 씨가 소개한 오일 가글</p><p class="note">에메랄드민트 280mL × 2개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCRyKq80PI">쿠팡에서 보기</a></div></article>
+<article data-date="270115" data-type="celeb" data-search="에스위두 무타공 드라이기 거치대 이지혜 ">
+<div class="info"><figure><img src="img/270115_35.webp" alt="에스위두 무타공 드라이기 거치대" loading="lazy" width="160" height="160"></figure><div><h2>에스위두 무타공 드라이기 거치대</h2><p class="desc">이지혜 씨가 소개한 드라이기 거치대</p><p class="note">그레이 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCQXRQ2vOS">쿠팡에서 보기</a></div></article>
+<article data-date="270114" data-type="celeb" data-search="사브르 비스트로 디너스푼 김나영 ">
+<div class="info"><figure><img src="img/270114_34.webp" alt="사브르 비스트로 디너스푼" loading="lazy" width="160" height="160"></figure><div><h2>사브르 비스트로 디너스푼</h2><p class="desc">김나영 씨가 소개한 숟가락</p><p class="note">버건디 1개 · 네이버는 버건디·디너스푼, 오늘의집은 버건디를 골라 주세요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCNUYZpwQe">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/5PWERpYb">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/ehrwKkX?af">오늘의집에서 보기</a></div></article>
+<article data-date="270113" data-type="celeb" data-search="아로마티카 티트리 퓨리파잉 샴푸 한혜진 ">
+<div class="info"><figure><img src="img/270113_33.webp" alt="아로마티카 티트리 퓨리파잉 샴푸" loading="lazy" width="160" height="160"></figure><div><h2>아로마티카 티트리 퓨리파잉 샴푸</h2><p class="desc">한혜진 씨가 소개한 샴푸</p><p class="note">두 곳 모두 400mL 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCRKix9A8i">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/FRoJYP5X">네이버에서 보기</a></div></article>
+<article data-date="270112" data-type="celeb" data-search="유한락스 펫 냄새얼룩 제거제 브라이언 ">
+<div class="info"><figure><img src="img/270112_32.webp" alt="유한락스 펫 냄새얼룩 제거제" loading="lazy" width="160" height="160"></figure><div><h2>유한락스 펫 냄새얼룩 제거제</h2><p class="desc">브라이언 씨가 소개한 반려동물 얼룩 제거제</p><p class="note">750mL 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCOR4dFuxM">쿠팡에서 보기</a></div></article>
+<article data-date="270111" data-type="celeb" data-search="라부르켓 히노키 린넨 워터 윤혜진 ">
+<div class="info"><figure><img src="img/270111_31.webp" alt="라부르켓 히노키 린넨 워터" loading="lazy" width="160" height="160"></figure><div><h2>라부르켓 히노키 린넨 워터</h2><p class="desc">윤혜진 씨가 소개한 린넨 워터</p><p class="note">1L + 스프레이 1세트</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCOC6VyJky">쿠팡에서 보기</a></div></article>
+<article data-date="270110" data-type="celeb" data-search="바퀜 마하 하이 3종 김나영 ">
+<div class="info"><figure><img src="img/270110_29.webp" alt="바퀜 마하 하이 3종" loading="lazy" width="160" height="160"></figure><div><h2>바퀜 마하 하이 3종</h2><p class="desc">김나영 씨가 소개한 진공 용기</p><p class="note">1L + 2L + 3.1L · 펌프 별도</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCSbQ5W8Ps">쿠팡에서 보기</a></div></article>
+<article data-date="270110" data-type="life" data-search="에버리즈 도시형 아이젠  생활용품">
+<div class="info"><figure><img src="img/270110_30.webp" alt="에버리즈 도시형 아이젠" loading="lazy" width="160" height="160"></figure><div><h2>에버리즈 도시형 아이젠</h2><p class="desc"><i>생활용품</i>직접 써본 미끄럼방지 아이젠</p><p class="note">쿠팡 에버리즈 2+2 · 네이버 트윈스파파 1+1, 브랜드가 달라요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jC1vyCRfhs">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xLNB1awZ">네이버에서 보기</a></div></article>
+<article data-date="270109" data-type="celeb" data-search="스크럽 마미 양면 수세미 최화정 ">
+<div class="info"><figure><img src="img/270109_28.webp" alt="스크럽 마미 양면 수세미" loading="lazy" width="160" height="160"></figure><div><h2>스크럽 마미 양면 수세미</h2><p class="desc">최화정 씨가 소개한 양면 수세미</p><p class="note">쿠팡 3개입 × 2 · 네이버·오늘의집 6개, 모두 총 6개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCQBJ8UF9o">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/GtYXMwIP">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/e2L6Wzp?af">오늘의집에서 보기</a></div></article>
+<article data-date="270108" data-type="celeb" data-search="바운스 프레시 리넨 건조기 시트 브라이언 ">
+<div class="info"><figure><img src="img/270108_27.webp" alt="바운스 프레시 리넨 건조기 시트" loading="lazy" width="160" height="160"></figure><div><h2>바운스 프레시 리넨 건조기 시트</h2><p class="desc">브라이언 씨가 소개한 건조기 시트</p><p class="note">240매 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCSqXf4FPM">쿠팡에서 보기</a></div></article>
+<article data-date="270107" data-type="celeb" data-search="에디슨 성인용 젓가락 김나영 ">
+<div class="info"><figure><img src="img/270107_26.webp" alt="에디슨 성인용 젓가락" loading="lazy" width="160" height="160"></figure><div><h2>에디슨 성인용 젓가락</h2><p class="desc">김나영 씨가 소개한 교정 젓가락</p><p class="note">오른손 + 왼손 세트 · 오늘의집은 오른손용 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCQcVBiQYS">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/5jXydrSe">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/GYwAZl5?af">오늘의집에서 보기</a></div></article>
+<article data-date="270106" data-type="celeb" data-search="센소다인 멀티케어 치약 홍진경 ">
+<div class="info"><figure><img src="img/270106_25.webp" alt="센소다인 멀티케어 치약" loading="lazy" width="160" height="160"></figure><div><h2>센소다인 멀티케어 치약</h2><p class="desc">홍진경 씨가 소개한 치약</p><p class="note">쿠팡·네이버 100g × 6개 · 오늘의집 100g × 3개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCOKFyFt6a">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/5ajYFW52">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/oEdsPJG?af">오늘의집에서 보기</a></div></article>
+<article data-date="270105" data-type="celeb" data-search="크리넥스 마이비데 키즈 이지혜 ">
+<div class="info"><figure><img src="img/270105_24.webp" alt="크리넥스 마이비데 키즈" loading="lazy" width="160" height="160"></figure><div><h2>크리넥스 마이비데 키즈</h2><p class="desc">이지혜 씨가 소개한 아이 화장실 물티슈</p><p class="note">쿠팡·네이버 40매 × 18팩 · 오늘의집 40매 × 9팩</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCPHZPWWlM">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xiLlARZX">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/knuEXZS?af">오늘의집에서 보기</a></div></article>
+<article data-date="270104" data-type="celeb" data-search="픽싯 룸데오도란트 윤혜진 ">
+<div class="info"><figure><img src="img/270104_23.webp" alt="픽싯 룸데오도란트" loading="lazy" width="160" height="160"></figure><div><h2>픽싯 룸데오도란트</h2><p class="desc">윤혜진 씨가 소개한 방향제</p><p class="note">머스크 470g 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCRfw7k8BM">쿠팡에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/51KN8rJ?af">오늘의집에서 보기</a></div></article>
+<article data-date="270103" data-type="celeb" data-search="알레시 누오보 밀라노 국자 김나영 ">
+<div class="info"><figure><img src="img/270103_22.webp" alt="알레시 누오보 밀라노 국자" loading="lazy" width="160" height="160"></figure><div><h2>알레시 누오보 밀라노 국자</h2><p class="desc">김나영 씨가 소개한 국자</p><p class="note">5180/10 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCNGyZLmEe">쿠팡에서 보기</a></div></article>
+<article data-date="270102" data-type="celeb" data-search="다우니 링클 릴리저 브라이언 ">
+<div class="info"><figure><img src="img/270102_21.webp" alt="다우니 링클 릴리저" loading="lazy" width="160" height="160"></figure><div><h2>다우니 링클 릴리저</h2><p class="desc">브라이언 씨가 소개한 주름 펴는 스프레이</p><p class="note">라이트 프레시 1L 1개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCPgjaee6K">쿠팡에서 보기</a></div></article>
+<article data-date="270101" data-type="celeb" data-search="마루쥬 세라믹 미니 석쇠 15cm 최화정 ">
+<div class="info"><figure><img src="img/270101_20.webp" alt="마루쥬 세라믹 미니 석쇠 15cm" loading="lazy" width="160" height="160"></figure><div><h2>마루쥬 세라믹 미니 석쇠 15cm</h2><p class="desc">최화정 씨가 소개한 미니 석쇠</p><p class="note">네이버는 해외직배송이라 가격 차이가 커요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCSLVvGmaG">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xZKZx1Rk">네이버에서 보기</a></div></article>
+<article data-date="261231" data-type="celeb" data-search="알레시 디어 찰리 바나나걸이 김나영 ">
+<div class="info"><figure><img src="img/261231_18.webp" alt="알레시 디어 찰리 바나나걸이" loading="lazy" width="160" height="160"></figure><div><h2>알레시 디어 찰리 바나나걸이</h2><p class="desc">김나영 씨가 소개한 바나나걸이</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCRD2zIYxM">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/F930nwqJ">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/FtKWQEt?af">오늘의집에서 보기</a></div></article>
+<article data-date="261231" data-type="life" data-search="브레프 파워액티브 라벤더  생활용품">
+<div class="info"><figure><img src="img/261231_19.webp" alt="브레프 파워액티브 라벤더" loading="lazy" width="160" height="160"></figure><div><h2>브레프 파워액티브 라벤더</h2><p class="desc"><i>생활용품</i>직접 써본 변기 세정제</p><p class="note">50g 2입 × 3팩 · 오늘의집은 2입 × 10개, 라벤더를 골라 주세요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jC1ivp3ARw">쿠팡에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/J1HbLzn?af">오늘의집에서 보기</a></div></article>
+<article data-date="261230" data-type="celeb" data-search="쿼시 올인원 세정 롤티슈 윤혜진 ">
+<div class="info"><figure><img src="img/261230_17.webp" alt="쿼시 올인원 세정 롤티슈" loading="lazy" width="160" height="160"></figure><div><h2>쿼시 올인원 세정 롤티슈</h2><p class="desc">윤혜진 씨가 소개한 청소 롤티슈</p><p class="note">200매 1통</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCN913GgIC">쿠팡에서 보기</a></div></article>
+<article data-date="261229" data-type="celeb" data-search="롱테이크 샌달우드 헤어오일 한혜진 ">
+<div class="info"><figure><img src="img/261229_16.webp" alt="롱테이크 샌달우드 헤어오일" loading="lazy" width="160" height="160"></figure><div><h2>롱테이크 샌달우드 헤어오일</h2><p class="desc">한혜진 씨가 소개한 헤어오일</p><p class="note">40mL 1병 · 네이버는 샌달우드 향을 골라 주세요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCQXlPAZ8m">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/x52EKtID">네이버에서 보기</a></div></article>
+<article data-date="261228" data-type="celeb" data-search="랩신 섬유항균제 브라이언 ">
+<div class="info"><figure><img src="img/261228_15.webp" alt="랩신 섬유항균제" loading="lazy" width="160" height="160"></figure><div><h2>랩신 섬유항균제</h2><p class="desc">브라이언 씨가 소개한 섬유항균제</p><p class="note">2L 용기 + 2L 리필 + 손소독티슈 구성</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCR4O6QiPI">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/Fc6Jj7WN">네이버에서 보기</a></div></article>
+<article data-date="261227" data-type="celeb" data-search="옥소 굿그립 강판 채칼 세트 김나영 ">
+<div class="info"><figure><img src="img/261227_14.webp" alt="옥소 굿그립 강판 채칼 세트" loading="lazy" width="160" height="160"></figure><div><h2>옥소 굿그립 강판 채칼 세트</h2><p class="desc">김나영 씨가 소개한 강판 세트</p><p class="note">판매처마다 가격 차이가 커요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCP2ZSjYT6">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/5RA1obju">네이버에서 보기</a></div></article>
+<article data-date="261226" data-type="celeb" data-search="닥터노아 대나무 아기칫솔 이지혜 ">
+<div class="info"><figure><img src="img/261226_13.webp" alt="닥터노아 대나무 아기칫솔" loading="lazy" width="160" height="160"></figure><div><h2>닥터노아 대나무 아기칫솔</h2><p class="desc">이지혜 씨가 소개한 아기칫솔</p><p class="note">1단계 6개입</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCOWcGrgFU">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/GNJTnDFG">네이버에서 보기</a></div></article>
+<article data-date="261225" data-type="celeb" data-search="스크럽대디 오리지널 수세미 최화정 ">
+<div class="info"><figure><img src="img/261225_12.webp" alt="스크럽대디 오리지널 수세미" loading="lazy" width="160" height="160"></figure><div><h2>스크럽대디 오리지널 수세미</h2><p class="desc">최화정 씨가 소개한 수세미</p><p class="note">쿠팡·네이버 6개입(색상 랜덤) · 오늘의집 옐로우 1개입</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCQnnF7fe8">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xSBhOdTc">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/lyJt7Zo?af">오늘의집에서 보기</a></div></article>
+<article data-date="261224" data-type="celeb" data-search="위칙 섬유 탈취제 윤혜진 ">
+<div class="info"><figure><img src="img/261224_11.webp" alt="위칙 섬유 탈취제" loading="lazy" width="160" height="160"></figure><div><h2>위칙 섬유 탈취제</h2><p class="desc">윤혜진 씨가 소개한 섬유 탈취제</p><p class="note">세 곳 모두 500mL 2개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCOnLZO9gi">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/GgUnN8uw">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/KT2ijnB?af">오늘의집에서 보기</a></div></article>
+<article data-date="261223" data-type="celeb" data-search="조지루시 가열식 가습기 3.1L 브라이언 ">
+<div class="info"><figure><img src="img/261223_10.webp" alt="조지루시 가열식 가습기 3.1L" loading="lazy" width="160" height="160"></figure><div><h2>조지루시 가열식 가습기 3.1L</h2><p class="desc">브라이언 씨가 소개한 가습기</p><p class="note">세 곳 모두 오프화이트 1대</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCPxAAg3lk">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/x4lPCZ5F">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/fb3w4OM?af">오늘의집에서 보기</a></div></article>
+<article data-date="261222" data-type="celeb" data-search="트라이앵글 줄리앤 커터 김나영 ">
+<div class="info"><figure><img src="img/261222_09.webp" alt="트라이앵글 줄리앤 커터" loading="lazy" width="160" height="160"></figure><div><h2>트라이앵글 줄리앤 커터</h2><p class="desc">김나영 씨가 소개한 채칼</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCNDvLVxg4">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/GLhqvteC">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/fJnxvWE?af">오늘의집에서 보기</a></div></article>
+<article data-date="261221" data-type="life" data-search="코멧 길이조절 키즈 옷걸이  육아용품">
+<div class="info"><figure><img src="img/261221_07.webp" alt="코멧 길이조절 키즈 옷걸이" loading="lazy" width="160" height="160"></figure><div><h2>코멧 길이조절 키즈 옷걸이</h2><p class="desc"><i>육아용품</i>직접 써본 아이 옷걸이</p><p class="note">화이트 20개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jC8uF1F6JM">쿠팡에서 보기</a></div></article>
+<article data-date="261221" data-type="celeb" data-search="실리만 실리콘 날개찜기 윤혜진 ">
+<div class="info"><figure><img src="img/261221_08.webp" alt="실리만 실리콘 날개찜기" loading="lazy" width="160" height="160"></figure><div><h2>실리만 실리콘 날개찜기</h2><p class="desc">윤혜진 씨가 소개한 실리콘 찜기</p><p class="note">WSK7225 보라색 1개 · 오늘의집은 같은 모델 다른 색(청양고추)만 있어요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jCNdoFSrBI">쿠팡에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/hwA9362?af">오늘의집에서 보기</a></div></article>
+<article data-date="261220" data-type="life" data-search="런드리 버킷 접이식 빨래바구니 코멧 에이플렉스 오늘리빙 생활용품">
+<div class="info"><figure><img src="img/261220_06.webp" alt="런드리 버킷 접이식 빨래바구니" loading="lazy" width="160" height="160"></figure><div><h2>런드리 버킷 접이식 빨래바구니</h2><p class="desc"><i>생활용품</i>직접 써본 빨래 옮기는 바구니</p><p class="note">제가 산 제품은 품절이라 같은 모양으로 골랐어요 · 쿠팡 코멧 홈 회색 · 네이버 에이플렉스 회색 · 오늘의집 오늘리빙</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jDPaLIWSt2">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xjY3h7Tl">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/JdKDPyy?af">오늘의집에서 보기</a></div></article>
+<article data-date="261218" data-type="celeb" data-search="스크럽대디 댐프 더스터 윤혜진 ">
+<div class="info"><figure><img src="img/261218_04.webp" alt="스크럽대디 댐프 더스터" loading="lazy" width="160" height="160"></figure><div><h2>스크럽대디 댐프 더스터</h2><p class="desc">윤혜진 씨가 소개한 먼지 닦는 스펀지</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jz4ZMy8RWu">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/5c8ca0MT">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/Oe5tMZV?af">오늘의집에서 보기</a></div></article>
+<article data-date="261218" data-type="life" data-search="쁘리엘르 다이노 방수패드  육아용품">
+<div class="info"><figure><img src="img/261218_05.webp" alt="쁘리엘르 다이노 방수패드" loading="lazy" width="160" height="160"></figure><div><h2>쁘리엘르 다이노 방수패드</h2><p class="desc"><i>육아용품</i>직접 써본 아기 방수패드</p><p class="note">다이노 민트 · 소형 1개 · 오늘의집은 소형을 골라 주세요</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jz5iYIFgNo">쿠팡에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/ueS9coo?af">오늘의집에서 보기</a></div></article>
+<article data-date="261217" data-type="life" data-search="홈스타 퍼펙트 세탁조 클리너  생활용품">
+<div class="info"><figure><img src="img/261217_02.webp" alt="홈스타 퍼펙트 세탁조 클리너" loading="lazy" width="160" height="160"></figure><div><h2>홈스타 퍼펙트 세탁조 클리너</h2><p class="desc"><i>생활용품</i>직접 써본 세탁조 클리너</p><p class="note">쿠팡 450mL 1개 · 네이버 450mL 3개 · 오늘의집 450mL 2개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jwT1V0EKzY">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/x1ubE4su">네이버에서 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/eAkcyoi?af">오늘의집에서 보기</a></div></article>
+<article data-date="261217" data-type="celeb" data-search="제롤 오리지널 아이스크림 스쿱 김나영 ">
+<div class="info"><figure><img src="img/261217_03.webp" alt="제롤 오리지널 아이스크림 스쿱" loading="lazy" width="160" height="160"></figure><div><h2>제롤 오리지널 아이스크림 스쿱</h2><p class="desc">김나영 씨가 소개한 아이스크림 스쿱</p><p class="note">두 곳 모두 2온스</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jwUPyU1ync">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xM5qeuhk">네이버에서 보기</a></div></article>
+<article data-date="261216" data-type="life" data-search="오보기 메쉬 수유베개  육아용품">
+<div class="info"><figure><svg viewBox="0 0 132 107" role="img" aria-label="수유베개 그림"><defs><pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#fff6e4"/><circle cx="2" cy="2" r=".85" fill="#be9970"/></pattern></defs><g transform="rotate(-13 66 53)" stroke="#986d4d" stroke-width="2"><rect x="17" y="23" width="98" height="69" rx="18" fill="#ebceac"/><rect x="17" y="17" width="98" height="69" rx="18" fill="url(#mesh)"/><rect x="23" y="23" width="86" height="57" rx="13" fill="none" stroke-dasharray="3 3" stroke-width="1"/></g></svg></figure><div><h2>오보기 메쉬 수유베개</h2><p class="desc"><i>육아용품</i>직접 써본 팔에 끼우는 수유베개</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jwaPpAzRzo">쿠팡에서 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/56XszT6l">네이버에서 보기</a></div></article>
+<article data-date="261216" data-type="celeb" data-search="한일스텐레스 몬트렉스 양수냄비 장영란 ">
+<div class="info"><figure><img src="img/261216_01.webp" alt="한일스텐레스 몬트렉스 양수냄비" loading="lazy" width="160" height="160"></figure><div><h2>한일스텐레스 몬트렉스 양수냄비</h2><p class="desc">장영란 씨가 소개한 15년 쓴 냄비</p><p class="note">영상 속 냄비와 같은 시리즈예요. 네이버는 20cm만 있어요.</p></div></div>
+<div class="btns"><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jwoyt7jCJo">쿠팡 20cm 보기</a><a class="cp" rel="sponsored noopener" target="_blank" href="https://link.coupang.com/a/jwpgBo9MKy">쿠팡 24cm 보기</a><a class="nv" rel="sponsored noopener" target="_blank" href="https://naver.me/xAfSMgPb">네이버 20cm 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/EB3mLVO?af">오늘의집 20cm 보기</a><a class="oh" rel="sponsored noopener" target="_blank" href="https://ozip.me/eKGPfFj?af">오늘의집 24cm 보기</a></div></article>
+</section>
+<p class="empty" id="empty" hidden>찾는 상품이 없어요.</p>
+<footer><p>가격·색상·구성은 각 판매처에서 확인해 주세요.</p>
+<p>이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.</p>
+<p>이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p>이 포스팅은 오늘의집 큐레이터 활동의 일환으로, 구매시 이에 따른 일정액의 수수료를 제공받습니다.</p></footer>
+</main>
+<script>
+const q=document.getElementById('q'),bs=[...document.querySelectorAll('nav button')],cs=[...document.querySelectorAll('article')],em=document.getElementById('empty');
+let tab='all';
+function run(){const s=q.value.trim().toLowerCase().replace(/\s+/g,'');let k=0;cs.forEach(c=>{const ok=(tab=='all'||c.dataset.type==tab)&&(!s||c.dataset.search.toLowerCase().replace(/\s+/g,'').includes(s));c.hidden=!ok;if(ok&&!('future' in c.dataset))k++});em.hidden=k>0;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab==tab))}
+function fromHash(){const h=location.hash.slice(1);tab=(h=='celeb'||h=='life')?h:'all';run()}
+bs.forEach(b=>b.onclick=()=>{tab=b.dataset.tab;history.replaceState(null,'',tab=='all'?location.pathname+location.search:'#'+tab);run()});
+q.oninput=run;addEventListener('hashchange',fromHash);addEventListener('DOMContentLoaded',fromHash);
+</script>
+<script data-goatcounter="https://drsseobom.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
